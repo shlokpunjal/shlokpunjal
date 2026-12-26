@@ -5,7 +5,7 @@
 <text class="l" style="animation-delay:0.0s" x="28" y="66" fill="#7ee787">$ whoami</text>
 <text class="l" style="animation-delay:0.6s" x="28" y="96" fill="#e6edf3">Shlok Punjal · Computer Technology, GP Solapur</text>
 <text class="l" style="animation-delay:1.2s" x="28" y="126" fill="#7ee787">$ cat now.txt</text>
-<text class="l" style="animation-delay:1.8s" x="28" y="156" fill="#e6edf3">Lead, CM Technical Club · keeper of the college website</text>
+<text class="l" style="animation-delay:1.8s" x="28" y="156" fill="#e6edf3">One of the Leads, Dept. Technical Club · keeper of the college website</text>
 <text class="l" style="animation-delay:2.4s" x="28" y="186" fill="#7ee787">$ ./shlok --mode</text>
 <text class="l" style="animation-delay:3.0s" x="28" y="216" fill="#ffa657">understand, build, measure</text>
 <rect class="c" x="28" y="232" width="10" height="17" fill="#e6edf3"/>
